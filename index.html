@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="https://getbootstrap.com/docs/4.0/assets/img/favicons/favicon.ico">
+
+    <title>Carousel Template for Bootstrap</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/4.0/examples/carousel/">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://getbootstrap.com/docs/4.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="https://getbootstrap.com/docs/4.0/examples/carousel/carousel.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <header>
+      <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+        <a class="navbar-brand" href="#">Carousel</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" href="#">Disabled</a>
+            </li>
+          </ul>
+          <form class="form-inline mt-2 mt-md-0">
+            <input class="form-control mr-sm-2" type="text" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+    </header>
+
+    <main role="main">
+
+      <div id="myCarousel" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+          <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+          <li data-target="#myCarousel" data-slide-to="1"></li>
+          <li data-target="#myCarousel" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="first-slide" src="data:image/jpeg;base64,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" alt="First slide">
+            <div class="container">
+              <div class="carousel-caption text-left">
+                <h1>calzoski prime.</h1>
+                <p>Unos cuantos han visto a Calzoski. Pero nadie está preparado para enfrentar a Calzoski Prime.
+
+Despojado de toda armadura innecesaria, portando únicamente los calzones sagrados de algodón reforzado y un solo ojo que lo ve absolutamente todo, Calzoski Prime representa el punto máximo de la evolución monstruosa. No necesita dos ojos para intimidar, no necesita ropa para imponer respeto y no necesita presentación para dominar el lobby. Cuando entra a la habitación, el aura se siente a tres cuadras; hasta Randall se vuelve visible por puro miedo y Sullivan pide autógrafos.
+
+No es un mito. No es un error de renderizado. Es el verdadero terror de Monstropolis en su máximo esplendor.
+                </p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Sign up today</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="second-slide" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_73WO7SrHgyGZ6Pd6vLcWJjZwQT9FOPyYDigcK_P8g&s=10" alt="Second slide">
+            <div class="container">
+              <div class="carousel-caption">
+                <h1>calzoski primeros años</h1>
+                <p>Antes de los calzones sagrados de algodón reforzado, antes de que su aura hiciera temblar los cimientos de Monsters, Inc., hubo un origen humilde.
+
+En los suburbios más tranquilos de Monstropolis, un joven y pequeño Mike aún no descubría su verdadero potencial. Con unos modestos trusitas infantiles de superhéroes y un solo ojo lleno de sueños (y de astigmatismo), pasaba sus tardes entrenando sustos frente al espejo de su cuarto. Nadie apostaba por él. Le decían que no daba miedo, que parecía una aceituna con patas y que jamás llegaría a las ligas mayores.
+
+Pero fue precisamente en esos primeros años donde forjó su carácter. Aprendió que la ropa convencional solo limitaba su aerodinámica y que el verdadero poder no venía de los rugidos, sino de la absoluta falta de vergüenza. Cada caída en el patio de recreo, cada burla en la primaria monstruosa, fue un paso más en el camino que lo llevaría a convertirse en la leyenda que todos conocemos hoy: Calzoski Prime.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Learn more</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="third-slide" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzs5r-iLnlTX2vbji14r53mQtzwP5BPTal8ygclC3Dbw&s=10" alt="Third slide">
+            <div class="container">
+              <div class="carousel-caption text-right">
+                <h1>CALZOSKI: RECIÉN PARIDO.</h1>
+                <p>Año cero de la era monstruosa. En la sala de partos del Hospital General de Monstropolis, el silencio era absoluto hasta que se escuchó el primer parpadeo.
+
+No hubo llanto, no hubo sustos, solo una pequeña esfera verde del tamaño de un limón mirando fijamente al doctor con un solo ojo gigantesco y una expresión de profunda confusión existencial. Aún no contaba con los calzones sagrados de algodón reforzado; apenas llevaba puesto el pañal desechable reglamentario de la clínica, ajustado con cinta adhesiva porque no tenían talla para algo tan esférico y sin cintura.
+
+Los médicos no sabían si pesarlo o ponerlo en una huevera. Sin embargo, cuando la enfermera lo cargó, notó que ya emanaba un 0.01% de su futura aura intimidante: el pediatra se puso nervioso y se le cayó el estetoscopio. Nadie en esa habitación sabía que acababan de recibir al futuro terror absoluto de las puertas del armario.. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+                <p><a class="btn btn-lg btn-primary" href="#" role="button">Browse gallery</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+
+      <!-- Marketing messaging and featurettes
+      ================================================== -->
+      <!-- Wrap the rest of the page in another container to center all the content. -->
+
+      <div class="container marketing">
+
+        <!-- Three columns of text below the carousel -->
+        <div class="row">
+          <div class="col-lg-4">
+            <img class="rounded-circle" src="data:image/jpeg;base64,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" alt="Generic placeholder image" width="140" height="140">
+            <h2>calzoski prime</h2>
+            <p>calzoski prime
+                nivel de combate:10000000000000 unidades.</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4">
+            <img class="rounded-circle" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_73WO7SrHgyGZ6Pd6vLcWJjZwQT9FOPyYDigcK_P8g&s=10" alt="Generic placeholder image" width="140" height="140">
+            <h2>calzoski primeros años</h2>
+            <p> etapa juvenil nivel de combate : 1000000 unidades.</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4">
+            <img class="rounded-circle" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzs5r-iLnlTX2vbji14r53mQtzwP5BPTal8ygclC3Dbw&s=10" alt="Generic placeholder image" width="140" height="140">
+            <h2>calzoski recien abortado</h2>
+            <p>recien parido,todo raro nivel de combate 1000 unidades</p>
+            <p><a class="btn btn-secondary" href="#" role="button">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+        </div><!-- /.row -->
+
+        <!-- START THE FEATURETTES -->
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading">calzoski prime. <span class="text-muted">.</span></h2>
+            <p class="lead">Unos cuantos han visto a Calzoski. Pero nadie está preparado para enfrentar a Calzoski Prime.
+
+Despojado de toda armadura innecesaria, portando únicamente los calzones sagrados de algodón reforzado y un solo ojo que lo ve absolutamente todo, Calzoski Prime representa el punto máximo de la evolución monstruosa. No necesita dos ojos para intimidar, no necesita ropa para imponer respeto y no necesita presentación para dominar el lobby. Cuando entra a la habitación, el aura se siente a tres cuadras; hasta Randall se vuelve visible por puro miedo y Sullivan pide autógrafos.
+
+No es un mito. No es un error de renderizado. Es el verdadero terror de Monstropolis en su máximo esplendor.</p>
+          </div>
+          <div class="col-md-5">
+            <img class="featurette-image img-fluid mx-auto" src="data:image/jpeg;base64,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" alt="Generic placeholder image">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading">primeros años <span class="text-muted"></span></h2>
+            <p class="lead">Antes de los calzones sagrados de algodón reforzado, antes de que su aura hiciera temblar los cimientos de Monsters, Inc., hubo un origen humilde.
+
+En los suburbios más tranquilos de Monstropolis, un joven y pequeño Mike aún no descubría su verdadero potencial. Con unos modestos trusitas infantiles de superhéroes y un solo ojo lleno de sueños (y de astigmatismo), pasaba sus tardes entrenando sustos frente al espejo de su cuarto. Nadie apostaba por él. Le decían que no daba miedo, que parecía una aceituna con patas y que jamás llegaría a las ligas mayores</p>
+          </div>
+          <div class="col-md-5 order-md-1">
+            <img class="featurette-image img-fluid mx-auto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_73WO7SrHgyGZ6Pd6vLcWJjZwQT9FOPyYDigcK_P8g&s=10" alt="Generic placeholder image">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <div class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading">recien parido <span class="text-muted">.</span></h2>
+            <p class="lead">Año cero de la era monstruosa. En la sala de partos del Hospital General de Monstropolis, el silencio era absoluto hasta que se escuchó el primer parpadeo.
+
+No hubo llanto, no hubo sustos, solo una pequeña esfera verde del tamaño de un limón mirando fijamente al doctor con un solo ojo gigantesco y una expresión de profunda confusión existencial. Aún no contaba con los calzones sagrados de algodón reforzado; apenas llevaba puesto el pañal desechable reglamentario de la clínica, ajustado con cinta adhesiva porque no tenían talla para algo tan esférico y sin cintura.
+
+Los médicos no sabían si pesarlo o ponerlo en una huevera. Sin embargo, cuando la enfermera lo cargó, notó que ya emanaba un 0.01% de su futura aura intimidante: el pediatra se puso nervioso y se le cayó el estetoscopio. Nadie en esa habitación sabía que acababan de recibir al futuro terror absoluto de las puertas del armario.. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+          </div>
+          <div class="col-md-5">
+            <img class="featurette-image img-fluid mx-auto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzs5r-iLnlTX2vbji14r53mQtzwP5BPTal8ygclC3Dbw&s=10" alt="Generic placeholder image">
+          </div>
+        </div>
+
+        <hr class="featurette-divider">
+
+        <!-- /END THE FEATURETTES -->
+
+      </div><!-- /.container -->
+
+      <!-- FOOTER -->
+      <footer class="container">
+        <p class="float-right"><a href="#">Back to top</a></p>
+        <p>&copy; 2017-2018 Company, Inc. &middot; <a href="#">Privacy</a> &middot; <a href="#">Terms</a></p>
+      </footer>
+    </main>
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery-slim.min.js"><\/script>')</script>
+    <script src="../../assets/js/vendor/popper.min.js"></script>
+    <script src="../../dist/js/bootstrap.min.js"></script>
+    <!-- Just to make our placeholder images work. Don't actually copy the next line! -->
+    <script src="../../assets/js/vendor/holder.min.js"></script>
+  </body>
+</html>
